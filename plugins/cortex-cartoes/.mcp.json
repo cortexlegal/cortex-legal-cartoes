@@ -2,7 +2,7 @@
   "mcpServers": {
     "cortex-legal": {
       "type": "http",
-      "url": "https://beta.cortexlegal.net.br/mcp"
+      "url": "https://app.cortexlegal.net.br/mcp"
     }
   }
 }
